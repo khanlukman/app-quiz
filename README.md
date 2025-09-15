@@ -1,1 +1,1 @@
-# app-quiz
+# quiz-web
